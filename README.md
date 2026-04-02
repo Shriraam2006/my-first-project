@@ -1,4 +1,4 @@
- Hi, I'm Shriraam 
+ Hi, I'm SHRI RAAM T
 
  Mechatronics Engineering Student  
  Interested in Embedded Systems & MERN Stack  
